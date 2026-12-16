@@ -1,0 +1,35 @@
+{
+  "dataset": "Synthetic Domestic Payments Training Dataset",
+  "reporting_period": "2026-09-01 to 2026-11-29",
+  "total_transactions": 100000,
+  "status": {
+    "success": 95904,
+    "failed": 1215,
+    "returned": 898,
+    "pending": 1983
+  },
+  "success_rate_percent": 95.90,
+  "failed_and_returned_rate_percent": 2.11,
+  "pending_rate_percent": 1.98,
+  "payment_rail_success_rate_percent": {
+    "UPI": 96.56,
+    "NEFT": 94.51,
+    "RTGS": 95.97,
+    "ACH": 92.95
+  },
+  "processing": {
+    "target_breaches": 222,
+    "invalid_processing_durations": 40
+  },
+  "data_quality": {
+    "duplicate_transaction_id_rows": 496,
+    "missing_beneficiary_account_ids": 180,
+    "missing_payment_references": 70,
+    "missing_transaction_amounts": 60,
+    "negative_transaction_amounts": 35,
+    "settlement_status_mismatches": 220,
+    "missing_failure_reasons": 160,
+    "missing_origin_bank_codes": 90
+  },
+  "data_note": "All records and results are synthetic and illustrative. Exception categories can overlap."
+}

@@ -1,0 +1,13 @@
+**Management Summary: Domestic Payments Operations**
+*Disclosure: All records and metrics in this report are synthetic.*
+
+During the reporting period (2026-09-01 to 2026-11-29), domestic payments processing totaled 100,000 transactions with an overall success rate of 95.9% (95,904 transactions). Failed and returned rates combined to 2.11% (1,215 failed; 898 returned), while 1.98% (1,983 transactions) remained pending.
+
+Comparing success rates across payment rails, UPI registered 96.56%, RTGS reached 95.97%, and NEFT logged 94.51%. ACH results were observed at 92.95% within this synthetic dataset.
+
+Processing exceptions included 222 illustrative target breaches and 40 invalid processing durations. Primary data-quality exceptions featured 496 duplicate transaction ID rows, 220 settlement status mismatches, 180 missing beneficiary account IDs, and 160 missing failure reasons (exception categories may overlap).
+
+Recommended operational follow-up actions:
+1. Perform manual operational reviews for the 1,983 pending transactions rather than clearing them automatically.
+2. Audit data capture routines to address data-quality exceptions without attributing them to unconfirmed root causes.
+3. Investigate operational queues to resolve the 222 processing target breaches.

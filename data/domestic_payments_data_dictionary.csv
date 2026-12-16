@@ -1,0 +1,22 @@
+Column,Description
+Transaction_ID,Synthetic transaction identifier; duplicates intentionally seeded in a small subset.
+Payment_Reference,Synthetic payment reference; some values are duplicated or missing.
+Initiated_Timestamp,Simulated initiation timestamp across a 90-day period.
+Payment_Rail,"Simulated payment channel: UPI, NEFT, RTGS, ACH."
+Transaction_Type,Simulated business purpose of the payment.
+Initiation_Channel,Simulated channel through which payment was initiated.
+Origin_Account_ID,Synthetic sender identifier; not a real account number.
+Beneficiary_Account_ID,Synthetic recipient identifier; not a real account number.
+Origin_Bank_Code,Synthetic code; not an actual IFSC or bank identifier.
+Beneficiary_Bank_Code,Synthetic code; not an actual IFSC or bank identifier.
+Amount_INR,Simulated INR amount; includes seeded missing and negative values.
+Currency,Currency label; INR throughout.
+Transaction_Status,"Simulated outcome: SUCCESS, PENDING, FAILED, RETURNED."
+Processed_Timestamp,Simulated processing timestamp.
+Settlement_Timestamp,Simulated settlement timestamp; some records are intentionally inconsistent.
+Return_or_Failure_Reason,Simulated reason for failed/returned transactions; some values are missing.
+Processing_Fee_INR,Illustrative synthetic fee; not an actual bank tariff.
+Processing_Duration_Minutes,Simulated processing duration; not an official SLA measurement.
+Simulated_Target_Minutes,Illustrative project threshold only; not an official payment-rail SLA.
+Business_Date,Date used for daily MIS grouping.
+Source_Batch_ID,Synthetic batch identifier for operational grouping.
