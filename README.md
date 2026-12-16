@@ -75,3 +75,10 @@ Generated summaries are reviewed by a human before use. Transaction-level identi
 Gemini is used as an assisting tool for summarisation, not as an authority for transaction decisions, payment approvals or root-cause determination.
 
 All generated content is subject to human review and verification against source metrics.
+
+
+## MIS Dashboard Preview
+
+The dashboard provides a consolidated view of transaction performance, payment-rail success rates, daily transaction trends and key operational indicators.
+
+![Domestic Payments MIS Dashboard](assets/mis_dashboard.png)
